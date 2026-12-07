@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+tensorflow==2.20.0
+numpy

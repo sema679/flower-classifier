@@ -1,0 +1,12 @@
+# Виртуальное окружение 
+venv/
+.venv/
+
+# Скачанные картинки 
+dataset/
+temp_download/
+
+
+__pycache__/
+*.pyc
+.idea/
